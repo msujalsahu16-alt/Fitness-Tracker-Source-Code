@@ -30,19 +30,21 @@ A full-stack fitness tracking application built to help users keep track of thei
 
 ```text
 Fitness-Tracker-Source-Code/
-└── Fitness_Tracker/
-    ├── client/                 # React + TypeScript frontend
-    │   └── src/
-    │       ├── components/     # Reusable UI components
-    │       ├── configs/        # API configuration
-    │       ├── context/        # Application and theme context
-    │       └── pages/          # Dashboard, food, activity, profile, etc.
-    └── server/                 # Strapi backend
-        ├── config/             # Strapi configuration
-        ├── database/           # Database files/configuration
-        └── src/
-            └── api/            # Content types, controllers and routes
+├── Backend/       # Strapi backend
+├── Frontend/      # React + TypeScript frontend
+├── screenshots/   # Application screenshots
+└── README.md
 ```
+
+## Application Screenshots
+
+Add your application screenshots to the `screenshots/` folder and link them here. Suggested filenames:
+
+- `screenshots/dashboard.png`
+- `screenshots/food-log.png`
+- `screenshots/activity-log.png`
+- `screenshots/profile.png`
+- `screenshots/login.png`
 
 ## Getting Started
 
@@ -56,19 +58,19 @@ Fitness-Tracker-Source-Code/
 
 ```bash
 git clone https://github.com/msujalsahu16-alt/Fitness-Tracker-Source-Code.git
-cd Fitness-Tracker-Source-Code/Fitness_Tracker
+cd Fitness-Tracker-Source-Code
 ```
 
 ### 2. Configure and start the backend
 
-Open a terminal in the backend folder:
+Open a terminal in the `Backend` folder:
 
 ```bash
-cd server
+cd Backend
 npm install
 ```
 
-Create your local environment file by copying the example:
+Create your local environment file from the example:
 
 - Windows PowerShell: `Copy-Item .env.example .env`
 - macOS/Linux: `cp .env.example .env`
@@ -97,14 +99,14 @@ The backend runs at `http://localhost:1337` by default. On first setup, complete
 
 ### 3. Configure and start the frontend
 
-Open a **second terminal** in the client folder:
+Open a **second terminal** in the `Frontend` folder:
 
 ```bash
-cd Fitness_Tracker/client
+cd Frontend
 npm install
 ```
 
-Create a `.env` file in the `client` folder and set the Strapi API base URL:
+Create a `.env` file in the `Frontend` folder:
 
 ```env
 VITE_STRAPI_API_URL=http://localhost:1337/api
@@ -120,7 +122,7 @@ Open the local URL printed by Vite in your browser (usually `http://localhost:51
 
 ## Useful Commands
 
-### Frontend (run inside `client`)
+### Frontend (run inside `Frontend`)
 
 | Command | Description |
 |---|---|
@@ -129,7 +131,7 @@ Open the local URL printed by Vite in your browser (usually `http://localhost:51
 | `npm run lint` | Run ESLint |
 | `npm run preview` | Preview the production build |
 
-### Backend (run inside `server`)
+### Backend (run inside `Backend`)
 
 | Command | Description |
 |---|---|
@@ -145,7 +147,7 @@ Do not commit real secrets, API keys, or local `.env` files. Keep credentials pr
 
 - Start the Strapi backend before using the frontend so API requests can reach the server.
 - The AI image-analysis functionality requires a valid Gemini API key.
-- This repository contains separate frontend and backend applications; install dependencies in both folders.
+- Install dependencies separately in both `Backend` and `Frontend` folders.
 
 ## Author
 
