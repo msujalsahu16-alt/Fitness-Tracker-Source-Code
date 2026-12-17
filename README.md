@@ -38,13 +38,15 @@ Fitness-Tracker-Source-Code/
 
 ## Application Screenshots
 
-Add your application screenshots to the `screenshots/` folder and link them here. Suggested filenames:
+### Home Dashboard
 
-- `screenshots/dashboard.png`
-- `screenshots/food-log.png`
-- `screenshots/activity-log.png`
-- `screenshots/profile.png`
-- `screenshots/login.png`
+**Dashboard overview**
+
+![FitTrack Home Dashboard – overview](screenshots/home-dashboard-top.webp)
+
+**Daily summary and weekly progress**
+
+![FitTrack Home Dashboard – weekly progress](screenshots/home-dashboard-progress.webp)
 
 ## Getting Started
 
