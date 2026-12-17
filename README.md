@@ -48,6 +48,10 @@ Fitness-Tracker-Source-Code/
 
 ![FitTrack Home Dashboard – weekly progress](screenshots/home-dashboard-progress.webp)
 
+### Food Log
+
+![FitTrack Food Log](screenshots/food-log.png)
+
 ## Getting Started
 
 ### Prerequisites
