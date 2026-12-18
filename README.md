@@ -56,6 +56,10 @@ Fitness-Tracker-Source-Code/
 
 ![FitTrack Activity Log](screenshots/activity-log.png)
 
+### Profile
+
+![FitTrack Profile](screenshots/profile.png)
+
 ## Getting Started
 
 ### Prerequisites
